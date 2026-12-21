@@ -1,6 +1,6 @@
 # Jabbersnap privacy policy
 
-Effective October 22, 2026. This policy covers the Jabbersnap Mac and
+Effective December 21, 2026. This policy covers the Jabbersnap Mac and
 Windows apps and the Jabbersnap remote. Historical Windows Lite releases
 have a separate policy in that repository's history.
 
@@ -35,9 +35,16 @@ terms and privacy policies: [Groq](https://groq.com/privacy-policy/),
 [OpenAI](https://openai.com/policies/privacy-policy/).
 
 API keys are stored in macOS Keychain or Windows Credential Manager and
-sent to their corresponding services. The app also contacts GitHub when
-you check for updates, and downloads the local transcription model on
-supported Macs. Remote firmware is bundled with the app.
+sent to their corresponding services. The app downloads the local
+transcription model on supported Macs. Remote firmware is bundled with the
+app.
+
+Once a day the app asks Jabbersnap's update server
+(updates-feed.jabbersnap.com, hosted by GitHub Pages) whether a newer
+version exists, and downloads it from GitHub when there is one. This cannot
+be turned off. These requests carry no version number, install identifier
+or settings; GitHub sees your computer's IP address, as with any web
+request. Nothing is installed until you click Update now.
 
 ## Data on your computer
 
